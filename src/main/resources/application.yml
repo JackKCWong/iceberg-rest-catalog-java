@@ -1,0 +1,19 @@
+server:
+  port: 8181
+
+spring:
+  application:
+    name: iceberg-rest-catalog
+
+iceberg:
+  catalog:
+    jdbc-url: jdbc:postgresql://localhost:5432/hive
+    username: hiveuser
+    password: password
+    driver-class-name: org.postgresql.Driver
+
+logging:
+  level:
+    com.example.iceberg: DEBUG
+    org.springframework.jdbc: DEBUG
+    org.postgresql: DEBUG
